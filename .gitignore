@@ -1,0 +1,8 @@
+/target
+/images/*.jpg
+/images/*.jpeg
+/images/*.png
+/images/processed/*
+predictions.jsonl
+predictions.csv
+model.pt
